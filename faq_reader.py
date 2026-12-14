@@ -13,8 +13,7 @@ def read_faq(path):
     return sections
 
 
-faq_path = Path(__file__).resolve().parent / "data" / "faq.md"
-sections = read_faq(faq_path)
+sections = read_faq("data/faq.md")
 for number, section in enumerate(sections, start=1):
     print(number, section["title"])
 
